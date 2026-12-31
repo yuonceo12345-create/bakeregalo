@@ -40,7 +40,7 @@ def trazos(d):
             if op == "M": sx, sy = x, y
     return ops
 
-def dibujar(c, svg, w, h, x0, y0, bw, bh, min_lado=40):
+def dibujar(c, svg, w, h, x0, y0, bw, bh, min_lado=45):
     s = min(bw/w, bh/h); ox = x0+(bw-w*s)/2; oy = y0+(bh-h*s)/2; total = 0
     for tag in re.findall(r"<path[^>]*>", svg):
         assert not re.search(r'fill="#[Ff]{3,6}"', tag), "trazo blanco inesperado"
